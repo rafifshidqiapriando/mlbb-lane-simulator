@@ -8,6 +8,21 @@
 6. Serang target
 7. Status pertandingan
 0. Keluar
+Pilihan: B0 (HP 200) -> T1 Top T2 Mid T3 Bottom 
+T1 Top (HP 100) -> B1 
+T2 Mid (HP 100) -> B1 
+T3 Bottom (HP 100) -> B1 
+B1 (HP 200) -> 
+
+=== MOBILE LEGENDS: LANE SIMULATOR ===
+1. Peta dan status turret
+2. Tambahkan minion
+3. Antrean minion
+4. Spawn minion
+5. Gerakkan minion
+6. Serang target
+7. Status pertandingan
+0. Keluar
 Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): Damage: Aksi berhasil
 B0 (HP 200) -> T1 Top T2 Mid T3 Bottom 
 T1 Top (HP 100) -> B1 
@@ -18,6 +33,37 @@ Top: Tidak ada minion aktif
 Mid: Tidak ada minion aktif
 Bottom: Tidak ada minion aktif
 Berlangsung
+
+=== MOBILE LEGENDS: LANE SIMULATOR ===
+1. Peta dan status turret
+2. Tambahkan minion
+3. Antrean minion
+4. Spawn minion
+5. Gerakkan minion
+6. Serang target
+7. Status pertandingan
+0. Keluar
+Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): Damage: Aksi berhasil
+B0 (HP 200) -> T1 Top T2 Mid T3 Bottom 
+T1 Top (HP 100) -> B1 
+T2 Mid (HP 100) -> B1 
+T3 Bottom (HP 100) -> B1 
+B1 (HP 200) -> 
+Top: Tidak ada minion aktif
+Mid: Tidak ada minion aktif
+Bottom: Tidak ada minion aktif
+Berlangsung
+
+=== MOBILE LEGENDS: LANE SIMULATOR ===
+1. Peta dan status turret
+2. Tambahkan minion
+3. Antrean minion
+4. Spawn minion
+5. Gerakkan minion
+6. Serang target
+7. Status pertandingan
+0. Keluar
+Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): M1(DMG 50) M2(DMG 75) 
 
 === MOBILE LEGENDS: LANE SIMULATOR ===
 1. Peta dan status turret
@@ -48,6 +94,39 @@ Berlangsung
 6. Serang target
 7. Status pertandingan
 0. Keluar
+Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): M2(DMG 75) 
+
+=== MOBILE LEGENDS: LANE SIMULATOR ===
+1. Peta dan status turret
+2. Tambahkan minion
+3. Antrean minion
+4. Spawn minion
+5. Gerakkan minion
+6. Serang target
+7. Status pertandingan
+0. Keluar
+Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): Aksi ditolak
+
+=== MOBILE LEGENDS: LANE SIMULATOR ===
+1. Peta dan status turret
+2. Tambahkan minion
+3. Antrean minion
+4. Spawn minion
+5. Gerakkan minion
+6. Serang target
+7. Status pertandingan
+0. Keluar
+Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): Aksi ditolak
+
+=== MOBILE LEGENDS: LANE SIMULATOR ===
+1. Peta dan status turret
+2. Tambahkan minion
+3. Antrean minion
+4. Spawn minion
+5. Gerakkan minion
+6. Serang target
+7. Status pertandingan
+0. Keluar
 Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): Aksi berhasil
 B0 (HP 200) -> T1 Top T2 Mid T3 Bottom 
 T1 Top (HP 100) -> B1 
@@ -58,6 +137,17 @@ Top: M1 @ T1 Top
 Mid: Tidak ada minion aktif
 Bottom: Tidak ada minion aktif
 Berlangsung
+
+=== MOBILE LEGENDS: LANE SIMULATOR ===
+1. Peta dan status turret
+2. Tambahkan minion
+3. Antrean minion
+4. Spawn minion
+5. Gerakkan minion
+6. Serang target
+7. Status pertandingan
+0. Keluar
+Pilihan: Lane (1 Top, 2 Mid, 3 Bottom): Aksi ditolak
 
 === MOBILE LEGENDS: LANE SIMULATOR ===
 1. Peta dan status turret

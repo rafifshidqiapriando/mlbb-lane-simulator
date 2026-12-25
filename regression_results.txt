@@ -1,0 +1,11 @@
+PASS 12 tes bawaan (stdout, stderr, exit code)
+PASS Lane 1: FIFO, penolakan, kemenangan (stdout, stderr, exit code)
+PASS Lane 2: FIFO, penolakan, kemenangan (stdout, stderr, exit code)
+PASS Lane 3: FIFO, penolakan, kemenangan (stdout, stderr, exit code)
+PASS Input tidak valid (stdout, stderr, exit code)
+PASS Keluar normal (stdout, stderr, exit code)
+PASS EOF saat menu (stdout, stderr, exit code)
+PASS EOF saat input lane (stdout, stderr, exit code)
+8/8 skenario identik dengan versi awal.
+
+Catatan: LeakSanitizer tidak dapat digunakan di lingkungan ini (ptrace); uji kebocoran memori belum terverifikasi.
